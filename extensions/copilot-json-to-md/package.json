@@ -1,0 +1,18 @@
+{
+  "name": "copilot-json-to-md",
+  "displayName": "Copilot JSON to Markdown",
+  "description": "Convert Copilot JSON clipboard format to readable Markdown in-place",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Other"],
+  "activationEvents": ["onCommand:copilotJsonToMd.convert"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copilotJsonToMd.convert",
+        "title": "Convert Copilot JSON to Markdown"
+      }
+    ]
+  }
+}
